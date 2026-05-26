@@ -1,0 +1,95 @@
+I have to Design a Tensor Engine
+
+
+What does I need to design :
+
+    1. Tensor object
+    2. Memory Management for the tensor object
+    3. Tensor Operations
+    4. Execution Engine
+    5. Parallelism
+    6. Hardware Acceleration
+
+
+
+Tensor object
+
+    class Tensor
+        data
+        shape
+        strides
+        datatype
+        device
+    
+
+    Techniques used in Tensor object
+        1. Contigous Layout : store object sequentially
+
+            It makes the object : SIMD Friendly , CPU cache friendly , Prefectch Friendly
+
+        2. Strides base views : This enables zero-copy tensor transformation
+
+        3. Alignment : 
+    
+
+Memory Management
+
+
+    Techniques used in Memory Management
+
+        1. Memory Pooling 
+        2. Arena Allocation
+        3. Slab Allocators
+        4. GPU Memory Pools
+        5. NUMA Awareness
+
+
+Tensor Operations
+
+    Techniques used in Tensor Operations
+        1. SIMD Vectorization
+        2. Cache Blocking / Tiling
+        3. Kernel Fusion
+        4. Lazy Evaluation
+        5. Quantization
+
+
+Exceution Graph
+    Represents computation as a graph
+
+    Enables:
+        scheduling
+        optimization
+        dependency tracking
+        fusion
+        autograd
+    
+    Techniques used :
+
+        1. Graph Optimization
+        2. Topological Scheduling
+        3. Operation Fusion
+        4. Static vs Dynamic Graphs
+        5. Memory Planning
+
+
+CPU/GPU Kernels
+
+
+    Techniques used : 
+        CPU Techniques
+        1. SIMD Intrinsics
+        2. Thread Parallelism
+        3. Cache-Aware Algorithms
+        4. Branch Minimization
+
+        GPU Techniques
+        1. CUDA Kernels
+        2. Warp-Level Programming
+        3. Shared Memory Tiling
+        4. Tensor Cores
+        5. Asynchronous Pipelines
+
+
+autograd
+    Will Design this later on
